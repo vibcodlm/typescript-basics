@@ -1,4 +1,5 @@
-//types 
+export{}
+//Types// 
 let product: string = "apple";
 let price: number = 10;
 let availability: boolean = true;
