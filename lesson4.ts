@@ -21,6 +21,18 @@ function getFinalPrice(product: Product): number {
     return product.price;
 }
 
-console.log(getFinalPrice(cart[0]));  // 9
-console.log(getFinalPrice(cart[1]));  // 15
-console.log(getFinalPrice(cart[2]));  // 50
+function getCartTotal(cart: Product[]): number {
+    // let total = cart.reduce((sum, item) => sum + item.price, 0);
+    // return total;
+    let total = 0;
+    for (const item of cart) {
+        total += getFinalPrice(item);
+    }
+    return total;
+}
+
+console.log(getFinalPrice(cart[0]));
+console.log(getFinalPrice(cart[1]));
+console.log(getFinalPrice(cart[2]));
+console.log("===================="); 
+console.log(getCartTotal(cart)); 
